@@ -3,7 +3,7 @@ from datetime import datetime, timedelta
 
 # ---------------- MySQL connection ----------------
 
-MYSQL_CONFIG = {"host": "localhost", "user": "root", "password": "Aiengineer@1", "database": "library"}
+MYSQL_CONFIG = {"host": "localhost", "user": "root", "password": "Your password", "database": "library"}
 
 def get_conn():
     """ This function connects python with the MySQL database """
